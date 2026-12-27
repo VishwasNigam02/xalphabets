@@ -2,6 +2,8 @@
 
 A React app that builds text one letter at a time, from on-screen A to Z buttons or a physical keyboard.
 
+**Live demo:** https://xalphabets-ten.vercel.app
+
 ## Features
 
 - Click a letter button, or type a letter, to add it to the text. Typed letters are always added as capitals.
